@@ -60,6 +60,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | DaVinci Resolve | [Kinoklip](https://github.com/SeniorMatt/kinoklip) |
 | CapCut | [CutVoke](https://github.com/frankShan001/CutVoke) |
 | Flat.io / Noteflight | [Ploq](https://github.com/specialith/ploq-app) |
+| SoundSource | [Fader](https://github.com/pantafive/fader) |
 
 ## Productivity
 
@@ -72,6 +73,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Notion | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy), [AFFiNE](https://affine.pro/), [Anytype](https://anytype.io/) |
 | Evernote | [Joplin](https://github.com/laurent22/joplin), [Logseq](https://logseq.com/) |
 | NotebookLM | [Knovum](https://github.com/madebyzan/knovum) |
+| Otter.ai | [Stenografista](https://github.com/pantafive/stenografista) |
 | Miro | [Excalidraw](https://github.com/excalidraw/excalidraw), [Tldraw](https://tldraw.com/) |
 | Dropbox | [Nextcloud](https://github.com/nextcloud/server), [ownCloud](https://owncloud.com/) |
 | Airtable | [NocoDB](https://github.com/nocodb/nocodb), [Baserow](https://baserow.io/) |
