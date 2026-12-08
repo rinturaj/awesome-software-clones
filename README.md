@@ -140,6 +140,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Mixpanel / Amplitude | [PostHog](https://github.com/PostHog/posthog) |
 | Hotjar | [OpenReplay](https://github.com/openreplay/openreplay) |
 | Datadog | [SigNoz](https://github.com/SigNoz/signoz) |
+| vidIQ / TubeBuddy | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) |
 
 ## Content & Publishing
 
