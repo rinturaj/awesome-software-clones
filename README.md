@@ -90,6 +90,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | DataGrip | [DBeaver](https://github.com/dbeaver/dbeaver) |
 | Charles Proxy | [mitmproxy](https://github.com/mitmproxy/mitmproxy) |
 | GitHub | [Forgejo](https://forgejo.org/), [Gitea](https://gitea.com/) |
+| GitHub Copilot coding agent (issue-to-PR) | [ProPR](https://github.com/integry/propr) |
 
 ## Testing & QA
 
