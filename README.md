@@ -41,6 +41,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 |---|---|
 | SketchUp | [BenchUp3D](https://github.com/BenchUp3D/editor) |
 | AutoCAD | [LibreCAD](https://librecad.org/), [QCAD](https://qcad.org/), [CADCraft](https://getartcraft.com/apps/cadcraft) |
+| RoomSketcher / Floorplanner | [TrueDraft CAD](https://www.truedraftcad.com/) |
 | SolidWorks | [FreeCAD](https://www.freecad.org/), [SolidCraft](https://github.com/tangency-labs/solidcraft) |
 | 3ds Max / Maya | [Blender](https://www.blender.org/) |
 | Substance 3D Painter | [TextureCraft](https://getartcraft.com/apps/texturecraft), [ArmorPaint](https://armorpaint.org/) |
