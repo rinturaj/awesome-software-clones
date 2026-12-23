@@ -99,6 +99,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Charles Proxy | [mitmproxy](https://github.com/mitmproxy/mitmproxy) |
 | GitHub | [Forgejo](https://forgejo.org/), [Gitea](https://gitea.com/) |
 | GitHub Copilot coding agent (issue-to-PR) | [ProPR](https://github.com/integry/propr) |
+| Claude Code on the web / Codex cloud | [Olivares AI](https://github.com/olivaresai/olivares) |
 | ShipFast / MakerKit | [a7S Builder](https://github.com/A7s-AI/a7s-builder) |
 
 ## Testing & QA
