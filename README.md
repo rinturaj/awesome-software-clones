@@ -174,6 +174,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | YNAB / Mint | [Actual](https://actualbudget.com/), [Firefly III](https://github.com/firefly-iii/firefly-iii) |
 | Personal Capital | [Maybe](https://github.com/maybe-finance/maybe) |
 | Expensify | [Firefly III](https://github.com/firefly-iii/firefly-iii) |
+| TradingView | [Kandle](https://github.com/Kernel-Hunter/kandle) |
 
 ## Education
 
