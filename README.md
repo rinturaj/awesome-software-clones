@@ -122,6 +122,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Zapier | [n8n](https://github.com/n8n-io/n8n), [Activepieces](https://www.activepieces.com/), [TulipFarm](https://github.com/TulipFarm/tulipfarm) |
 | Grok Bot / Claude Duet / Dots | [kwant](https://github.com/alexsergivan/kwant) |
 | Browse AI | [Crawlee](https://github.com/apify/crawlee) |
+| ScraperAPI | [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) |
 | Typeform | [Formbricks](https://github.com/formbricks/formbricks) |
 | OpenAI Skydive / desktop computer-use agents | [VegaFlow](https://vegaflow.dev/) |
 
