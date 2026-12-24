@@ -142,7 +142,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Calendly | [Cal.com](https://github.com/calcom/cal.com) |
 | DocuSign | [Documenso](https://github.com/documenso/documenso) |
 | Zendesk | [FreeScout](https://github.com/freescout-helpdesk/freescout) |
-| Slack | [Mattermost](https://github.com/mattermost/mattermost), [Zulip](https://zulip.com/) |
+| Slack | [Alook](https://alook.ai), [Mattermost](https://github.com/mattermost/mattermost), [Zulip](https://zulip.com/) |
 | Outlook | [MailCraft](https://mailcraft.work), [Thunderbird](https://www.thunderbird.net/) |
 | Square Point of Sale / Loyverse POS | [Open POS](https://github.com/onepiece92/openPOS) |
 
