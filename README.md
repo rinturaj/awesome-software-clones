@@ -87,7 +87,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Toby | [Stackboard](https://github.com/swole/stackboard) |
 | Jira / Linear | [Plane](https://plane.so/), [Windshift](https://windshift.sh/) |
 | ChatGPT | [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) |
-| Claude Cowork | [Orkas](https://github.com/Orkas-AI/Orkas) |
+| Claude Cowork | [Orkas](https://github.com/Orkas-AI/Orkas), [OmegaStar](https://github.com/itsfutsy/OmegaStar) |
 | CleanMyMac | [Cublet](https://github.com/Undertone0809/Cublet) |
 
 ## Developer Tools
