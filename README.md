@@ -60,7 +60,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | After Effects | [EffectCraft](https://getartcraft.com/apps/effectcraft), [HyperFrames](https://github.com/heygen-com/hyperframes), [Natron](https://natrongithub.github.io/) |
 | Adobe Animate | [AniCraft](https://getartcraft.com/apps/anicraft), [OpenToonz](https://opentoonz.github.io/) |
 | Audition | [Audacity](https://www.audacityteam.org/), [Ardour](https://ardour.org/), [SoundCraft](https://getartcraft.com/apps/soundcraft) |
-| Opus Clip | [Clips Kitty](https://github.com/ColinGPT9/clips-studio), [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) |
+| Opus Clip | [Clips Kitty](https://github.com/ColinGPT9/clips-studio), [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp), [ViralMint](https://github.com/openclaw-easy/ViralMint) |
 | DaVinci Resolve | [Kinoklip](https://github.com/SeniorMatt/kinoklip) |
 | CapCut | [CutVoke](https://github.com/frankShan001/CutVoke) |
 | Flat.io / Noteflight | [Ploq](https://github.com/specialith/ploq-app) |
