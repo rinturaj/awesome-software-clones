@@ -36,6 +36,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Lightroom | [Darktable](https://www.darktable.org/), [RawTherapee](https://rawtherapee.com/), [LightCraft](https://getartcraft.com/apps/lightcraft) |
 | InDesign | [DesignCraft](https://getartcraft.com/apps/designcraft), [Scribus](https://www.scribus.net/) |
 | RapidResizer / StencilPro | [Thermal Tattoo Stencil PDF Calibrator](https://github.com/soler-yang/thermal-tattoo-stencil-pdf-calibrator) (partial — 1:1 PostScript 72 pt/in thermal stencil sizing & PDF calibration) |
+| Microsoft Paint | [ItsPaint](https://github.com/joshlin2201/itspaint) (partial — macOS paint and screenshot markup) |
 
 ## 3D Modeling & CAD
 
