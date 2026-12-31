@@ -93,6 +93,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | WinRAR | [Archive Labs](https://protagonistlabs.app/archivelabs/) (partial — opens RAR, makes 7z, ZIP and TAR on Windows; creating RAR needs WinRAR installed) |
 | Revo Uninstaller | [Uproot](https://protagonistlabs.app/uproot/) |
 | EaseUS Partition Master | [Disk Labs](https://protagonistlabs.app/disklabs/) (partial — shrink, move, clone and back up partitions on Windows) |
+| Raycast | [Niwcast](https://github.com/RMoura98/niwcast) (partial — app search, calculator, clipboard history, emoji and quicklinks on Windows) |
 
 ## Developer Tools
 
