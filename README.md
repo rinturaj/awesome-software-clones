@@ -145,7 +145,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 
 | Commercial Software | Open-source Alternative |
 |---|---|
-| Salesforce / HubSpot | [Twenty](https://github.com/twentyhq/twenty), [SuiteCRM](https://suitecrm.com/) |
+| Salesforce / HubSpot | [Twenty](https://github.com/twentyhq/twenty), [SuiteCRM](https://suitecrm.com/), [obop](https://github.com/SpaceCorps/obop) (lead tracking, quotes and invoicing) |
 | Calendly | [Cal.com](https://github.com/calcom/cal.com) |
 | DocuSign | [Documenso](https://github.com/documenso/documenso) |
 | Zendesk | [FreeScout](https://github.com/freescout-helpdesk/freescout) |
